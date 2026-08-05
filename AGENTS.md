@@ -313,3 +313,13 @@ Eğer bunlardan herhangi biri hatalıysa veya tasarım sınıfta kalırsa, kulla
    - Yorumlarda geçen 'bize indirim yaptı' gibi spesifik/anlık olaylardan yola çıkarak sitenin ortasına devasa 'Sokak Hayvanlarına Özel İndirim Kampanyası' gibi bağlayıcı ve gerçek dışı kampanyalar uydurma.
 10. **🖼️ İnteraktif Galeri Kuralı:**
    - Eğer işletme fotoğraflarını sergileyeceğin bir 'Galeri' yapıyorsan, sadece yan yana dizilmiş sıkıcı statik görseller kullanma. Ya görseller Marquee bant şeklinde kaysın ya da resimlere tıklandığında ekranı kaplayan şık bir MODAL/LIGHTBOX açılsın.
+
+<!-- BEGIN:nextjs-agent-rules -->
+
+# This is NOT the Next.js you know
+
+This version has breaking changes — APIs, conventions, and file structure may all differ from your training data. Read the relevant guide in `node_modules/next/dist/docs/` (resolved from this file's directory; in monorepos the `next` package may not be visible from the repo root) before writing any code. Heed deprecation notices.
+
+This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
+
+<!-- END:nextjs-agent-rules -->
