@@ -1,0 +1,299 @@
+{
+  "business": {
+    "name": "GRANDE FLOWERS",
+    "legalName": "GRANDE FLOWERS / FATİH ÇİÇEKÇİ",
+    "category": "Çiçekçi",
+    "phone": "0533 209 72 63",
+    "phoneHref": "tel:05332097263",
+    "whatsapp": "905332097263",
+    "whatsappMessage": "Merhaba, GRANDE FLOWERS / FATİH ÇİÇEKÇİ hakkında bilgi almak istiyorum",
+    "email": "info@grandeflowers.com.tr",
+    "address": "Koca Mustafapaşa, Org. Abdurrahman Nafiz Gürman Cd. No:173, 34100 Fatih/İstanbul",
+    "district": "Fatih, İstanbul",
+    "mapEmbedUrl": "https://maps.google.com/maps?q=41.0006135,28.9327379&z=16&output=embed",
+    "mapUrl": "https://maps.google.com/?cid=16405817935659408983",
+    "lat": 41.0006135,
+    "lng": 28.9327379,
+    "instagram": "https://www.instagram.com/grande_flowers_",
+    "rating": 4.7,
+    "reviewCount": 61,
+    "openingHours": [
+      { "day": "Pazartesi", "hours": "24 saat açık" },
+      { "day": "Salı", "hours": "24 saat açık" },
+      { "day": "Çarşamba", "hours": "24 saat açık" },
+      { "day": "Perşembe", "hours": "24 saat açık" },
+      { "day": "Cuma", "hours": "24 saat açık" },
+      { "day": "Cumartesi", "hours": "24 saat açık" },
+      { "day": "Pazar", "hours": "24 saat açık" }
+    ]
+  },
+  "hero": {
+    "eyebrow": "Fatih, Koca Mustafapaşa",
+    "title": "Her anın önemli hale gelmesi için çiçek",
+    "subtitle": "Açıkçası, her müşteriye özel tasarımı ve çiçek seçimi hizmetiyle, her anın önemli hale gelmesi isteğini güçlendiriyoruz. Düğün, doğum günü ve sevdiklerinize hediye edeceğiniz özel günler için taze buketler.",
+    "ctaPrimary": "Ürünleri İncele",
+    "ctaPrimaryHref": "/urunler/",
+    "ctaSecondary": "0533 209 72 63",
+    "ctaSecondaryHref": "tel:05332097263",
+    "image": "/images/google/photo-5.jpg"
+  },
+  "usps": [
+    {
+      "title": "Profesyonel ve Yaratıcı Tasarım",
+      "description": "Her buket, işletmemizin özenli çiçek ustaları tarafından siparişe özel olarak, müşterinin talep ettiği renk ve tarza uygun şekilde elle hazırlanır."
+    },
+    {
+      "title": "Uzun Ömürlü, Taze Çiçek",
+      "description": "Çiçeklerimiz düzenli olarak yenilenir ve doğru saklama koşullarında tutulur; müşterilerimiz günlerce taze kalan buketlerden memnun kalır."
+    },
+    {
+      "title": "Fatih'te Hızlı Teslimat",
+      "description": "Koca Mustafapaşa'daki mağazamızdan Fatih ve yakın çevresine siparişlerinizi gecikmeye mahal vermeden, özenle paketleyerek ulaştırıyoruz."
+    }
+  ],
+  "about": {
+    "title": "Fatih'in Köşesinde, 173 Numarada",
+    "paragraphs": [
+      "GRANDE FLOWERS, Fatih'in Koca Mustafapaşa mahallesinde, Org. Abdurrahman Nafiz Gürman Caddesi üzerinde hizmet veren bir mahalle çiçekçisidir. Vitrinimizde her gün taze gelen güller, orkideler, kır çiçekleri ve mevsimlik aranjmanlar yer alır; dükkânımıza adımını atan herkes kendine ya da sevdiğine uygun bir buket bulur.",
+      "Çiçek seçimi kişisel bir iştir; bu yüzden her siparişte müşterimizle birlikte renk, tema ve bütçeye göre buketi şekillendiriyoruz. Düğün araba çiçeğinden gelin buketine, doğum günü sürprizinden yas çelengine kadar geniş bir yelpazede, elle hazırlanan çiçek düzenlemeleri sunuyoruz.",
+      "Yıl boyu, günün her saatinde ulaşılabilir olmamız sayesinde Fatih ve çevresindeki müşterilerimiz acil ihtiyaçlarında da bize güveniyor. Google üzerinde 60'ı aşkın değerlendirme ile 4.7 puanlık memnuniyetimiz, işimizi özenle yaptığımızın en somut göstergesi."
+    ],
+    "image": "/images/google/photo-3.jpg"
+  },
+  "delivery": {
+    "title": "Özel Gün Çiçek Teslimatı",
+    "subtitle": "Fatih ve çevresine aynı gün elden teslim",
+    "intro": "Doğum günü, yıldönümü, sevgililer günü veya beklenmedik bir jest için son ana kaldıysanız da GRANDE FLOWERS yanınızda. Sipariş saatine göre Fatih ve civar mahallelere aynı gün içinde teslimat imkânı sunuyoruz; teslimat süresi ve uygunluk için sipariş öncesi telefon veya WhatsApp'tan mağazamızla iletişime geçmeniz yeterli.",
+    "items": [
+      {
+        "title": "Düğün ve Nişan Çiçekleri",
+        "description": "Gelin buketinden araba süslemesine, nikah masası aranjmanından salon çiçeklerine kadar özel günün konseptine uygun tasarımlar hazırlıyoruz."
+      },
+      {
+        "title": "Çelenk ve Yas Çiçekleri",
+        "description": "Cenaze törenleri ve anma günleri için saygın, özenle hazırlanmış çelenk ve çiçek düzenlemelerini adrese zamanında ulaştırıyoruz."
+      },
+      {
+        "title": "Kurumsal ve Açılış Çiçekleri",
+        "description": "İş yeri açılışları, kurumsal etkinlikler ve ofis siparişleri için toplu ve kurumsal çiçek çözümleri sunuyoruz."
+      },
+      {
+        "title": "Doğum Günü ve Sürpriz Buketler",
+        "description": "Sevdiklerinizi mutlu edecek renkli, mevsimlik çiçeklerden oluşan sürpriz buketleri aynı gün adresine gönderiyoruz."
+      }
+    ]
+  },
+  "categories": [
+    { "id": "buketler", "name": "Buketler" },
+    { "id": "guller", "name": "Güller" },
+    { "id": "orkideler", "name": "Orkideler" },
+    { "id": "saksi-cicekleri", "name": "Saksı Çiçekleri" },
+    { "id": "ozel-gun", "name": "Özel Gün Aranjmanları" },
+    { "id": "celenk", "name": "Çelenk ve Yas Çiçekleri" }
+  ],
+  "products": [
+    {
+      "id": "kirmizi-gul-buketi-25",
+      "name": "25 Kırmızı Gül Buketi",
+      "category": "guller",
+      "price": 1850,
+      "oldPrice": null,
+      "shortDescription": "Zarif pembe-altın ambalajlı, 25 adet taze kırmızı gülden oluşan büyük buket.",
+      "description": "Sevginizi anlatmanın en klasik ve etkileyici yolu: özenle seçilmiş 25 adet taze kırmızı gülü, yeşillik ve mevsim dallarıyla birlikte pembe-altın ambalajla saran GRANDE FLOWERS imzalı buket. Yıldönümü, evlilik teklifi veya sevgiliye özel bir jest için hazırlanmıştır. Güller mağazamıza gün içinde taze olarak gelir, siparişiniz elle bağlanarak hazırlanır.",
+      "images": ["/images/google/photo-5.jpg", "https://loremflickr.com/800/800/redroses,bouquet"],
+      "badge": null,
+      "inStock": true
+    },
+    {
+      "id": "karma-mevsim-buketi",
+      "name": "Karma Mevsim Buketi",
+      "category": "buketler",
+      "price": 950,
+      "oldPrice": 1100,
+      "shortDescription": "Ayçiçeği, lilyum ve kır çiçeklerinden oluşan renkli, canlı mevsim buketi.",
+      "description": "Ayçiçeği, beyaz lilyum, eustoma ve mevsim papatyalarının bir araya geldiği bu buket, doğum günleri ve 'sadece çünkü seni düşündüm' anları için idealdir. Sarı ve beyaz tonların hakim olduğu canlı kompozisyon, kraft kağıt ambalaj ve saten kurdele ile tamamlanır.",
+      "images": ["/images/google/photo-4.jpg", "https://loremflickr.com/800/800/sunflowerbouquet"],
+      "badge": "Çok Satan",
+      "inStock": true
+    },
+    {
+      "id": "beyaz-orkide-saksi",
+      "name": "Beyaz Orkide (Saksılı)",
+      "category": "orkideler",
+      "price": 780,
+      "oldPrice": null,
+      "shortDescription": "Seramik saksıda, çift dallı, uzun ömürlü beyaz phalaenopsis orkide.",
+      "description": "Zarif ve sade bir hediye arayanlar için çift dallı beyaz phalaenopsis orkide, dekoratif seramik saksısı içinde sunulur. Ofis açılışı, hoşgeldin hediyesi veya ev dekorasyonu için haftalar boyunca çiçek açmaya devam eder; bakım kartı ile birlikte teslim edilir.",
+      "images": ["https://loremflickr.com/800/800/whiteorchid,plant"],
+      "badge": null,
+      "inStock": true
+    },
+    {
+      "id": "mor-orkide-saksi",
+      "name": "Mor Orkide (Saksılı)",
+      "category": "orkideler",
+      "price": 820,
+      "oldPrice": null,
+      "shortDescription": "Tek dallı, canlı mor tonlarda phalaenopsis orkide.",
+      "description": "Yoğun mor tonlarıyla dikkat çeken tek dallı phalaenopsis orkide, siyah dekoratif saksısı ile birlikte sunulur. Uzun ömürlü yapısı sayesinde hem hediye hem de kalıcı bir ev/ofis bitkisi olarak tercih edilir.",
+      "images": ["https://loremflickr.com/800/800/purpleorchid,flower"],
+      "badge": null,
+      "inStock": true
+    },
+    {
+      "id": "gelin-buketi-beyaz",
+      "name": "Beyaz Gelin Buketi",
+      "category": "ozel-gun",
+      "price": 2400,
+      "oldPrice": null,
+      "shortDescription": "Beyaz gül ve lilyumdan, saten kurdele detaylı özel gelin buketi.",
+      "description": "Beyaz gül, lilyum ve gypsophila'nın (cennet çiçeği) bir araya geldiği bu gelin buketi, düğün konseptinize göre renk ve çiçek tercihleri özelleştirilerek hazırlanır. Sipariş öncesi mağazamızla görüşerek düğün tarihine göre teslimat planlaması yapıyoruz.",
+      "images": ["https://loremflickr.com/800/800/weddingbouquet,whiterose"],
+      "badge": null,
+      "inStock": true
+    },
+    {
+      "id": "kutu-cicek-kirmizi",
+      "name": "Kırmızı Gül Kutu Çiçek",
+      "category": "ozel-gun",
+      "price": 1450,
+      "oldPrice": null,
+      "shortDescription": "Siyah hediye kutusunda, sık dizilmiş kırmızı güllerden oluşan aranjman.",
+      "description": "Şık siyah kutu içerisinde sık dizilmiş kırmızı güllerden oluşan bu aranjman, hem masaüstünde uzun süre dekoratif durur hem de kutuyu açan kişiye unutulmaz bir sürpriz yaşatır. Üzerine küçük bir not kartı eklenebilir.",
+      "images": ["https://loremflickr.com/800/800/flowerbox,redrose"],
+      "badge": "Yeni",
+      "inStock": true
+    },
+    {
+      "id": "saksi-yesil-bitki",
+      "name": "Yeşil Yapraklı Saksı Bitkisi",
+      "category": "saksi-cicekleri",
+      "price": 550,
+      "oldPrice": null,
+      "shortDescription": "Bakımı kolay, iç mekana uygun yeşil yapraklı dekoratif saksı bitkisi.",
+      "description": "Az ışıkla idare edebilen, bakımı kolay yeşil yapraklı saksı bitkisi; ev veya ofis köşelerini canlandırmak isteyenler için doğru tercih. Dekoratif saksısıyla birlikte teslim edilir.",
+      "images": ["https://loremflickr.com/800/800/houseplant,green"],
+      "badge": null,
+      "inStock": true
+    },
+    {
+      "id": "papatya-buketi",
+      "name": "Beyaz Papatya Buketi",
+      "category": "buketler",
+      "price": 620,
+      "oldPrice": null,
+      "shortDescription": "Sade ve ferah, beyaz papatyalardan oluşan gündelik buket.",
+      "description": "Herhangi bir özel gün gerekmeden, 'sadece iyi hissettirsin' diye hazırlanan sade ve ferah bir buket. Beyaz papatyalar ve yeşilliklerden oluşur, kraft kağıda sarılı olarak sunulur.",
+      "images": ["https://loremflickr.com/800/800/daisybouquet,white"],
+      "badge": null,
+      "inStock": true
+    },
+    {
+      "id": "pembe-gul-buketi-15",
+      "name": "15 Pembe Gül Buketi",
+      "category": "guller",
+      "price": 1150,
+      "oldPrice": null,
+      "shortDescription": "Şefkat ve teşekkürü ifade eden 15 adet pembe gülden oluşan buket.",
+      "description": "Anneler günü, teşekkür veya 'seni önemsiyorum' demek istediğiniz her an için 15 adet pembe gülden oluşan zarif buket. Krem rengi ambalaj ve saten kurdele ile tamamlanır.",
+      "images": ["https://loremflickr.com/800/800/pinkroses,bouquet"],
+      "badge": null,
+      "inStock": true
+    },
+    {
+      "id": "yas-celengi-beyaz-kirmizi",
+      "name": "Yas Çelengi (Beyaz - Kırmızı)",
+      "category": "celenk",
+      "price": 1650,
+      "oldPrice": null,
+      "shortDescription": "Cenaze törenleri için hazırlanan, saygın beyaz-kırmızı çiçek çelengi.",
+      "description": "Cenaze törenlerinde sevdiklerinize saygınızı ve baş sağlığı dileğinizi iletmek için hazırlanan klasik çelenk modelimiz; beyaz ve kırmızı kır çiçekleriyle özenle örülür, üzerine talep edilen yazı ile kurdele eklenir. Fatih ve çevresine aynı gün teslimat imkânı sunuyoruz.",
+      "images": ["/images/google/photo-2.jpg"],
+      "badge": null,
+      "inStock": true
+    },
+    {
+      "id": "yas-celengi-tek-renk",
+      "name": "Yas Çelengi (Tek Renk Kır Çiçeği)",
+      "category": "celenk",
+      "price": 1450,
+      "oldPrice": null,
+      "shortDescription": "Sade, tek renk kır çiçeklerinden oluşan zarif yas çelengi.",
+      "description": "Daha sade bir anma töreni için tek renk kır çiçeklerinden oluşan, zarif ve düzenli bir çelenk modeli. Bant üzerine kurum veya kişi ismi eklenerek özelleştirilebilir.",
+      "images": ["https://loremflickr.com/800/800/funeralwreath,flowers"],
+      "badge": null,
+      "inStock": true
+    },
+    {
+      "id": "eflatun-orkide-mini",
+      "name": "Mini Eflatun Orkide",
+      "category": "orkideler",
+      "price": 490,
+      "oldPrice": null,
+      "shortDescription": "Küçük boy, eflatun tonlarında dekoratif mini orkide.",
+      "description": "Masa üstü veya küçük hediye paketleri için ideal, kompakt boyutlu eflatun tonlarda mini phalaenopsis orkide. Küçük seramik saksısıyla birlikte teslim edilir.",
+      "images": ["https://loremflickr.com/800/800/miniorchid,purple"],
+      "badge": null,
+      "inStock": true
+    }
+  ],
+  "reviews": [
+    {
+      "name": "Yıldız Anğay",
+      "date": "4 ay önce",
+      "rating": 5,
+      "text": "Çiçekler taze ve çok güzel buketler özenle hazırlanıyor teslimi gecikmeden hızlı geliyor fiyat performansı çok iyi tavsiye ederim"
+    },
+    {
+      "name": "Sara Türkkan",
+      "date": "4 ay önce",
+      "rating": 5,
+      "text": "Biz çok memnunuz çok tazeler hemen solmuyor günlerce taze kalıyor kalitesi efsane severek sipariş veriyoruz"
+    },
+    {
+      "name": "İzzet Karabul",
+      "date": "4 ay önce",
+      "rating": 5,
+      "text": "Fotoğrafta göründüğünden bile daha güzel bir buket geldi 😍🌹 Güller inanılmaz taze ve dolgun, paketleme çok şık. Çok özenli hazırlanmış ellerinize sağlık grande flowers 🙏"
+    },
+    {
+      "name": "Hasan Doğan",
+      "date": "4 ay önce",
+      "rating": 5,
+      "text": "Eşim için çiçek almıştım, eşime hızlı bir şekilde ulaştırdığınız için çok teşekkür ederim. Eşim çiçeklerinize bayıldı. Hem özenli yaptığınız buket için hem de canlı ve araya diğer çiçekçiler gibi kötü çiçek koymadığınız için çok teşekkür ederim 🙏🏻🙏🏻🙏🏻"
+    }
+  ],
+  "gallery": [
+    "/images/google/photo-1.jpg",
+    "/images/google/photo-3.jpg",
+    "/images/google/photo-4.jpg",
+    "/images/google/photo-5.jpg",
+    "/images/google/photo-2.jpg"
+  ],
+  "faq": [
+    {
+      "question": "GRANDE FLOWERS nerede bulunuyor?",
+      "answer": "Mağazamız Fatih, Koca Mustafapaşa mahallesinde, Org. Abdurrahman Nafiz Gürman Caddesi No:173 adresinde yer alıyor."
+    },
+    {
+      "question": "GRANDE FLOWERS hangi saatlerde açık?",
+      "answer": "Mağazamız haftanın 7 günü, günün 24 saati açıktır. Acil çiçek ihtiyaçlarınızda gece veya gündüz bize ulaşabilirsiniz."
+    },
+    {
+      "question": "Aynı gün teslimat yapıyor musunuz?",
+      "answer": "Evet, Fatih ve yakın çevresine uygunluk durumuna göre aynı gün içinde teslimat sağlıyoruz. Kesin teslimat saati için sipariş öncesi telefon veya WhatsApp'tan bize ulaşmanızı öneririz."
+    },
+    {
+      "question": "Sipariş nasıl verebilirim?",
+      "answer": "Web sitemizdeki ürünler sayfasından ürünü sepete ekleyip online sipariş oluşturabilir, dilerseniz doğrudan telefon veya WhatsApp üzerinden de sipariş verebilirsiniz."
+    },
+    {
+      "question": "Hangi ödeme yöntemlerini kabul ediyorsunuz?",
+      "answer": "Kapıda ödeme, banka havalesi/EFT ve kredi kartı ile ödeme seçeneklerini sunuyoruz."
+    },
+    {
+      "question": "Düğün ve cenaze çiçeği siparişi verebilir miyim?",
+      "answer": "Evet, gelin buketinden çelenklere kadar özel gün ve tören çiçeklerini talebinize göre hazırlıyor, adrese teslim ediyoruz."
+    }
+  ]
+}

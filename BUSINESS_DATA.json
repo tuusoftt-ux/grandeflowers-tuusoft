@@ -1,0 +1,70 @@
+{
+  "business": {
+    "id": "191d25d4-464c-4487-a4f5-11317526366c",
+    "name": "GRANDE FLOWERS / FATİH ÇİÇEKÇİ",
+    "category": "Çiçekçi",
+    "google_types": [
+      "florist",
+      "market",
+      "wholesaler",
+      "point_of_interest",
+      "service",
+      "store",
+      "establishment"
+    ],
+    "rating": 4.7,
+    "review_count": 61,
+    "address": "abd, Koca Mustafapaşa, Org. Abdurrahman Nafiz Gürman Cd. no:173, 34100 Fatih/İstanbul",
+    "phone": "0533 209 72 63",
+    "google_maps_url": "https://maps.google.com/?cid=16405817935659408983&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA",
+    "opening_hours": {
+      "openNow": true,
+      "weekdayDescriptions": [
+        "Pazartesi: 24 saat açık",
+        "Salı: 24 saat açık",
+        "Çarşamba: 24 saat açık",
+        "Perşembe: 24 saat açık",
+        "Cuma: 24 saat açık",
+        "Cumartesi: 24 saat açık",
+        "Pazar: 24 saat açık"
+      ]
+    },
+    "website": "https://www.instagram.com/grande_flowers_?igsh=MTUxMXlkODR6dG5uaA==",
+    "instagram_url": "https://www.instagram.com/grande_flowers_",
+    "facebook_url": null
+  },
+  "ai_analysis": {
+    "summary": "GRANDE FLOWERS, Fatih'te yer alan bir çiçekçidir. Yüksek kaliteli çiçek ürünleri ve profesyonelliği ile müşterilerin ilk tercihi haline gelen bir işletmedir.",
+    "siteType": "E_COMMERCE_CATALOG",
+    "brandTone": "Profesyonel ve yaratıcı",
+    "typography": "Montserrat + Open Sans",
+    "generatedAt": "2026-08-05T01:23:41.018Z",
+    "colorPalette": [
+      "Fakat Mavidir (#032B44)",
+      "Eşsiz KIRMIZI (#E53935)",
+      "Yeşillendirme (#8BC34A)"
+    ],
+    "layoutConcept": "\"Açıkçası, her müşteriye özel tasarımı ve çiçek seçimi hizmetiyle, her anın önemli hale gelmesi isteğini güçlendiriyoruz.\"",
+    "pageStructure": [
+      "Anasayfa",
+      "Hakkımızda",
+      "Ürünler",
+      "Özel Gün Çiçek Nakliyat",
+      "İletişim"
+    ],
+    "targetAudience": "Giyinmesi ve dekore edilmesi planlanan evlilik, doğum günü gibi özel günler için çiçek seçimi yapanlar, ayrıca evlilik gibi özel günler için hediye almak isteyenler",
+    "competitorNotes": "Bölgedeki rakiplere kıyasla daha profesyoneller ve daha çok çeşitlilik sunuyor",
+    "signatureElement": "Zarif çiçek tasarımları arası ince kenarlı ışıl ışıltısı efektleri",
+    "suggestedServices": [
+      "landing page",
+      "kurumsal web sitesi",
+      "mobil uyumluluk",
+      "SEO"
+    ],
+    "uniqueSellingPoints": [
+      "Profesyonel ve yaratıcı çiçek tasarımları",
+      "Ürünlerin yüksek kalitesi ve uzun ömre sahip olması",
+      "Dünya standartlarında çiçekçi hizmetleri"
+    ]
+  }
+}
